@@ -1,14 +1,24 @@
-const numbers = [10, 9, 42, 52, 67, 69,33, 44, 11, 22]
-const result = numbers.filter((number) =>{
-    return number > 30
+const names = ["Ali", "Vali","Sardor","Bexruz"]
+const result = names.find((name) =>{
+    return name === "Ali"
 })
 console.log(result);
 
-const names = ["Ali", "Bekzod", "Vali", "Abdulloh", "Hasan"]
-const resultName = names.filter((name) =>{
-    return name.length > 4
+
+
+
+const fruits = ["Grape", "Apple","Mango", "Orange"]
+
+const result_fruits = fruits.findIndex((friut) =>{
+    return friut === "Mango"
 })
-console.log(resultName);
+console.log(result_fruits);
 
 
 
+
+const numbers = [10, 15, 20, 30]
+const result_num = numbers.find((number) =>{
+    return number > 15
+})
+console.log(result_num);
