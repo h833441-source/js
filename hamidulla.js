@@ -10,3 +10,4 @@ const user = {
 user.country = "Uzbekistan"
 console.log(user);
 delete user.street
+user.city = "Tashkent"
