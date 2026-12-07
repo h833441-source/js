@@ -1,13 +1,29 @@
 const user = {
     name: "Hamidulla",
     age: 14,
-    surname:"Mirsamatov",
-    street: "Honobod",
- subject:{
-  Courses: "Frontend"
- }
+    country: "Uzbekistan",
+    city: "Tashkent",
+    street: "Honobod"
 }
-user.country = "Uzbekistan"
-console.log(user);
-delete user.street
-user.city = "Tashkent"
+const result = Object.keys(user)
+console.log(result);
+
+const user2 = {
+    name: "Hamidulla",
+    age: 14,
+    country: "Uzbekistan",
+    city: "Tashkent",
+    street: "Honobod"
+}
+const result2 = Object.values(user2)
+console.log(result2);
+
+const user3 = {
+    name: "Hamidulla",
+    age: 14,
+    country: "Uzbekistan",
+    city: "Tashkent",
+    street: "Honobod"
+}
+const result3 = Object.entries(user3)
+console.log(result3);
