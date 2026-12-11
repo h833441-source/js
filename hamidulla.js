@@ -1,5 +1,4 @@
-const timer = setTimeout(() =>{
-    console.log("Hello!");
+const timer = setInterval(() => {
+    console.log("Яша Лава");
     
-}, 4000)
-
+}, 1000);
