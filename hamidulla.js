@@ -1,36 +1,22 @@
-const fruits = ["Banana" , "Orange", "Grape", "Strawberry", "Apple"]
-const result = fruits.some((fruit) => {
-    return fruit.startsWith("B");
-});
-console.log(result);
+let menu = Number(prompt("1 - 5GB(20 000 so'm)","2 - 15GB(40 000 so'm)"," 3 - 30GB(60 000 so'm)"))
 
+switch (menu) {
+    case 1:
+         console.log("5GB");
+         
+        break;
 
-const fruitss = ["Banana" , "Orange", "Grape", "Strawberry", "Apple"]
-const result1 = fruitss.every((fruit) => {
-    return fruit.startsWith("A");
-});
-console.log(result1)
-
-const fruitsss = ["Banana" , "Orange", "Grape", "Strawberry", "Apple"]
-const result2 = fruitsss.some((fruit) => {
-    return fruit.startsWith("Orange");
-});
-console.log(result2)
-
-const numbers = [5, 10, 15, 20, 25, 30, 35, 40, 45]
-const result3 = numbers.some((num) =>{
-    return num > 40
-})
-console.log(result3);
-
-const numberss = [5, 10, 15, 20, 25, 30, 35, 40, 45]
-const result4 = numberss.every((num) =>{
-    return num > 10
-})
-console.log(result4);
-
-const numbersss = [5, 10, 15, 20, 25, 30, 35, 40, 45]
-const result5 = numbersss.some((num) =>{
-    return num = 15
-})
-console.log(result3);
+         case 2:
+         console.log("15GB");
+         
+        break;
+         case 3:
+         console.log("30GB sotib oldiz");
+         
+        break;
+        
+    default:
+        console.log("Tarif tanlang");
+        
+        break;
+}
