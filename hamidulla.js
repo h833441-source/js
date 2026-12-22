@@ -1,16 +1,4 @@
-function updateDateTime() {
-  const date = new Date();
+const screen = document.querySelector("#screen")
 
-  document.querySelector("#date").textContent =
-    date.toLocaleDateString("uz-UZ");
-
-//   document.querySelector("#time").textContent =
-//     date.toLocaleTimeString("uz-UZ");
-
-    document.querySelector("#date").textContent = date;
-}
-
-updateDateTime();
-
-
-setInterval(updateDateTime, 1000);
+screen.setAttribute("src", "Снимок экрана 2026-12-16 125625.png")
+screen.setAttribute("alt", "New screen")
