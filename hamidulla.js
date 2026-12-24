@@ -1,4 +1,6 @@
-const list = document.querySelector("#list")
-const liElement = document.createElement("li")
-liElement.textContent = "HTML"
-list.prepend(liElement)
+const title = document.querySelector("#title")
+const newTitle = document.createElement("h2")
+
+newTitle.textContent = "Новый заголовок"
+
+title.replaceWith(newTitle)
