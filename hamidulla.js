@@ -1,4 +1,4 @@
-const title = document.querySelector("#title")
-const li = document.createElement("li")
-li.textContent = "CSS"
-title.appendChild(li)
+const body = document.querySelector("body")
+const h2 = document.createElement("h2")
+h2.textContent = "Hello"
+body.append(h2)
